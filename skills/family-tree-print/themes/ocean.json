@@ -1,0 +1,50 @@
+{
+ "description": "Seaside: teal, aqua, navy and coral",
+ "font": "adventor",
+ "frame": "single",
+ "ink": "#16323f",
+ "muted": "#4d6772",
+ "muted_small_print": "#324c57",
+ "duplicate_text": "#5f7882",
+ "bark": [
+  "#b3a48c",
+  "#8b7c66"
+ ],
+ "shoot": "#a2937b",
+ "families": [
+  [
+   "#4fb0a8",
+   "#23807a",
+   "#105650"
+  ],
+  [
+   "#7cc4dd",
+   "#3f92b0",
+   "#1f6480"
+  ],
+  [
+   "#4a6fa5",
+   "#2a4c80",
+   "#16305a"
+  ],
+  [
+   "#ee9a7c",
+   "#c7654a",
+   "#8c3d28"
+  ]
+ ],
+ "highlight": "#16456b",
+ "glint": "#e3f6f5",
+ "box": "#fbfefe",
+ "box_duplicate": "#ebf4f5",
+ "grass": [
+  "#7fb89a",
+  "#3d7a5c"
+ ],
+ "stem": "#23807a",
+ "paper": [
+  "#fbfdfc",
+  "#f0f7f6",
+  "#dcebea"
+ ]
+}

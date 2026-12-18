@@ -1,0 +1,38 @@
+{
+ "description": "Old engraving: brown tones only",
+ "font": "termes",
+ "families": [
+  [
+   "#b89b72",
+   "#8a6c44",
+   "#5c4426"
+  ],
+  [
+   "#cdb48a",
+   "#a08355",
+   "#6b5330"
+  ],
+  [
+   "#a48a6a",
+   "#77603f",
+   "#4f3d24"
+  ],
+  [
+   "#c2a47e",
+   "#94764c",
+   "#634b2a"
+  ]
+ ],
+ "highlight": "#5a2d17",
+ "glint": "#ead9b6",
+ "grass": [
+  "#a08a5e",
+  "#5c4a2a"
+ ],
+ "stem": "#77603f",
+ "paper": [
+  "#faf3e3",
+  "#f3e8d0",
+  "#e6d5b3"
+ ]
+}

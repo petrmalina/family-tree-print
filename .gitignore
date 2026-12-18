@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+*_layout_failed.json
+_*.html
+_*.pdf
+*.tif
+examples/*.pdf
+examples/*.jpg
+.idea/
+.vscode/
+.DS_Store
+out/
+_tmp_*
+_measure_*/
+_export_*/
+_cover_*/
+.pytest_cache/

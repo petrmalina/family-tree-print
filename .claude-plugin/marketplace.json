@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "family-tree-print",
+  "description": "Claude Code skill: illustrated family tree poster for print.",
+  "owner": {
+    "name": "Petr Malina"
+  },
+  "plugins": [
+    {
+      "name": "family-tree-print",
+      "source": "./",
+      "description": "Illustrated family tree poster for large-format print, plus an A4 booklet. 20 themes, 15 languages.",
+      "author": {
+        "name": "Petr Malina"
+      }
+    }
+  ]
+}

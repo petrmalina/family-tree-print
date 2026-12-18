@@ -1,0 +1,48 @@
+{
+ "title": "The Novák Family Tree",
+ "width_mm": 700,
+ "height_mm": 500,
+ "theme": "classic",
+ "lang": "en",
+ "sides": [
+  ["Novák", "grandfather Josef · Dolní Lhota"],
+  ["Dvořák", "grandmother Marie · Horní Lhota"],
+  ["Svoboda", "grandfather Karel · Nová Ves"],
+  ["Černý", "grandmother Anna · Stará Ves"]
+ ],
+ "people": {
+  "1": {"given": "Jana", "surname": "Nováková", "years": "* 1985"},
+  "2": {"given": "Petr", "surname": "Novák", "years": "* 1958"},
+  "3": {"given": "Eva", "surname": "Svobodová", "years": "* 1960"},
+  "4": {"given": "Josef", "surname": "Novák", "years": "1930–2001", "occupation": "locksmith", "place": "Dolní Lhota"},
+  "5": {"given": "Marie", "surname": "Dvořáková", "years": "1933–2010", "occupation": "seamstress", "place": "Horní Lhota"},
+  "6": {"given": "Karel", "surname": "Svoboda", "years": "1928–1995", "occupation": "farmer", "place": "Nová Ves"},
+  "7": {"given": "Anna", "surname": "Černá", "years": "1931–2015", "place": "Stará Ves"},
+  "8": {"given": "František", "surname": "Novák", "years": "1898–1970", "occupation": "blacksmith", "place": "Dolní Lhota", "facts": [ "* 1898 Dolní Lhota No. 12", "blacksmith, the last one in the family", "× 1924 Božena Malá from Kamenice", "† 1970 Dolní Lhota" ]},
+  "9": {"given": "Božena", "surname": "Malá", "years": "1902–1980", "place": "from Kamenice"},
+  "10": {"given": "Václav", "surname": "Dvořák", "years": "1900–1965", "occupation": "farmer", "place": "Horní Lhota"},
+  "11": {"given": "Růžena", "surname": "Veselá", "years": "* 1905", "place": "Horní Lhota"},
+  "12": {"given": "Antonín", "surname": "Svoboda", "years": "1895–1960", "occupation": "farmer", "place": "Nová Ves"},
+  "13": {"given": "Kateřina", "surname": "Pokorná", "years": "1899–1975", "place": "from Lipová"},
+  "14": {"given": "Jan", "surname": "Černý", "years": "1897–1950", "occupation": "miller", "place": "Stará Ves"},
+  "15": {"given": "Ludmila", "surname": "Krátká", "years": "1901–1988", "place": "Stará Ves"},
+  "16": {"given": "Jan", "surname": "Novák", "years": "1865–1930", "occupation": "blacksmith", "place": "Dolní Lhota"},
+  "17": {"given": "Anna", "surname": "Kučerová", "years": "c. 1870–1940", "place": "from Újezd", "uncertain": true, "note": "Her origin is uncertain: the marriage record says only \"from Újezd\"."},
+  "20": {"given": "Josef", "surname": "Dvořák", "years": "1868–1931", "occupation": "farmer", "place": "Horní Lhota"},
+  "21": {"given": "Marie", "surname": "Nováková", "years": "1872–1944", "place": "Dolní Lhota"},
+  "28": {"given": "Matěj", "surname": "Černý", "years": "1860–1920", "occupation": "miller", "place": "Stará Ves"},
+  "32": {"given": "Vojtěch", "surname": "Novák", "years": "1830–1899", "occupation": "blacksmith", "place": "Dolní Lhota"},
+  "33": {"given": "Barbora", "surname": "Fialová", "years": "1835–1890", "place": "from Hůrka"}
+ },
+ "duplicates": {
+  "42": 32,
+  "43": 33
+ },
+ "places": {
+  "Dolní Lhota": {"lat": 50.031, "lon": 15.972},
+  "Horní Lhota": {"lat": 50.058, "lon": 16.021},
+  "Nová Ves": {"lat": 49.981, "lon": 15.905},
+  "Stará Ves": {"lat": 49.952, "lon": 16.064},
+  "Kamenice": {"lat": 50.085, "lon": 15.88}
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "description": "School blackboard: chalk pastels on dark green",
+ "font": "schola",
+ "leaf": "linden",
+ "frame": "single",
+ "on_paper": "#f1eee2",
+ "muted_on_paper": "#c3c7ba",
+ "legend_tone": 0,
+ "shadow": "#0a120f",
+ "shadow_opacity": ".45",
+ "bark": [
+  "#9a8a74",
+  "#73654f"
+ ],
+ "shoot": "#8a7a64",
+ "families": [
+  [
+   "#f0d98a",
+   "#c2a84a",
+   "#6e5a1a"
+  ],
+  [
+   "#f2a9b4",
+   "#c46e7e",
+   "#7c3545"
+  ],
+  [
+   "#9fd0e0",
+   "#5f9db3",
+   "#2d5f73"
+  ],
+  [
+   "#b9dba0",
+   "#82ab64",
+   "#476a2f"
+  ]
+ ],
+ "highlight": "#7c3545",
+ "glint": "#fffbe0",
+ "box": "#fbf9f0",
+ "box_duplicate": "#e9e6d8",
+ "grass": [
+  "#82ab64",
+  "#3f6a35"
+ ],
+ "stem": "#82ab64",
+ "paper": [
+  "#35544a",
+  "#2a453c",
+  "#1d312b"
+ ]
+}

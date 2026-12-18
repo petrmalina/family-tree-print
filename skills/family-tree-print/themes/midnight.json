@@ -1,0 +1,50 @@
+{
+ "description": "Night sky: gold, teal, rose and silver leaves on deep navy",
+ "font": "pagella",
+ "on_paper": "#e9dfc4",
+ "muted_on_paper": "#b9b39f",
+ "legend_tone": 0,
+ "shadow": "#05080f",
+ "shadow_opacity": ".5",
+ "bark": [
+  "#8c7a66",
+  "#66574a"
+ ],
+ "shoot": "#7d6c5a",
+ "families": [
+  [
+   "#e0bf6a",
+   "#b8923a",
+   "#6e531a"
+  ],
+  [
+   "#62b5ad",
+   "#33857e",
+   "#1c5550"
+  ],
+  [
+   "#dd8fa0",
+   "#b25a70",
+   "#7a3046"
+  ],
+  [
+   "#a9bcd6",
+   "#7088ab",
+   "#3f5475"
+  ]
+ ],
+ "highlight": "#8a1f3a",
+ "glint": "#fff3c4",
+ "box": "#fbf6e9",
+ "box_duplicate": "#ece4d0",
+ "grass": [
+  "#4f7a6a",
+  "#27483e"
+ ],
+ "stem": "#33857e",
+ "paper": [
+  "#22324f",
+  "#18253d",
+  "#0e1728"
+ ]
+}

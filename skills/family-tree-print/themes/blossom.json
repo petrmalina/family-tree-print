@@ -1,0 +1,45 @@
+{
+ "description": "Orchard in bloom: pink, fresh green, lilac and salmon",
+ "leaf": "linden",
+ "bark": [
+  "#a58a78",
+  "#7d6353"
+ ],
+ "shoot": "#967b69",
+ "families": [
+  [
+   "#e59bb0",
+   "#c2607c",
+   "#8f3552"
+  ],
+  [
+   "#9fc27a",
+   "#6b9345",
+   "#44652a"
+  ],
+  [
+   "#b79ad1",
+   "#8463a8",
+   "#5a3f7a"
+  ],
+  [
+   "#f0aa8c",
+   "#c9714e",
+   "#8f4527"
+  ]
+ ],
+ "highlight": "#b0305a",
+ "glint": "#fdeef2",
+ "box": "#fffaf6",
+ "box_duplicate": "#f9eee9",
+ "grass": [
+  "#8fb060",
+  "#4c6b2a"
+ ],
+ "stem": "#6b9345",
+ "paper": [
+  "#fffaf4",
+  "#fbf1ea",
+  "#f3e0d8"
+ ]
+}

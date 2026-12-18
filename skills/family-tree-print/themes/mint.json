@@ -1,0 +1,53 @@
+{
+ "description": "Soft pastels: mint, peach, sky blue and blush",
+ "font": "adventor",
+ "leaf": "linden",
+ "frame": "none",
+ "box_style": "plain",
+ "shadow_opacity": ".16",
+ "ink": "#33403d",
+ "muted": "#63716e",
+ "muted_small_print": "#465451",
+ "duplicate_text": "#73807d",
+ "bark": [
+  "#bfae9d",
+  "#958474"
+ ],
+ "shoot": "#ae9d8c",
+ "families": [
+  [
+   "#8fd3b8",
+   "#4f9e80",
+   "#2a6b53"
+  ],
+  [
+   "#f5b895",
+   "#cc8058",
+   "#8a4f30"
+  ],
+  [
+   "#98c4e8",
+   "#5a8dba",
+   "#325f88"
+  ],
+  [
+   "#f0a8b8",
+   "#c46a80",
+   "#863f52"
+  ]
+ ],
+ "highlight": "#2a6b53",
+ "glint": "#f5fffa",
+ "box": "#ffffff",
+ "box_duplicate": "#f0f6f3",
+ "grass": [
+  "#9fd3a8",
+  "#4f9e68"
+ ],
+ "stem": "#4f9e80",
+ "paper": [
+  "#fbfffd",
+  "#f3faf6",
+  "#e3f1ea"
+ ]
+}

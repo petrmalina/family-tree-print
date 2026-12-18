@@ -1,0 +1,41 @@
+{
+ "description": "Summer meadow: fresh green, buttercup, cornflower and poppy",
+ "font": "adventor",
+ "leaf": "willow",
+ "families": [
+  [
+   "#8cc152",
+   "#5c9226",
+   "#3a6412"
+  ],
+  [
+   "#f0cf48",
+   "#c29a12",
+   "#7f6406"
+  ],
+  [
+   "#6f9fe0",
+   "#3f6fb5",
+   "#234880"
+  ],
+  [
+   "#e96a5a",
+   "#bd3a2c",
+   "#82201a"
+  ]
+ ],
+ "highlight": "#bd3a2c",
+ "glint": "#f7f5b0",
+ "box": "#fffef6",
+ "box_duplicate": "#f4f2e2",
+ "grass": [
+  "#8cc152",
+  "#3a6412"
+ ],
+ "stem": "#5c9226",
+ "paper": [
+  "#fefef4",
+  "#f8f8e6",
+  "#ebeccb"
+ ]
+}

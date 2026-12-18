@@ -1,0 +1,39 @@
+{
+ "description": "Herbarium plate: vivid greens with a touch of yellow on cream",
+ "font": "bonum",
+ "leaf": "linden",
+ "families": [
+  [
+   "#6fae4a",
+   "#46832a",
+   "#2c5a18"
+  ],
+  [
+   "#c3c644",
+   "#91951e",
+   "#5f620e"
+  ],
+  [
+   "#3f9a86",
+   "#1f6f5f",
+   "#114b40"
+  ],
+  [
+   "#9ab86a",
+   "#6c8c3f",
+   "#465f24"
+  ]
+ ],
+ "highlight": "#1f6f5f",
+ "glint": "#eef5b8",
+ "grass": [
+  "#6fae4a",
+  "#2c5a18"
+ ],
+ "stem": "#46832a",
+ "paper": [
+  "#fdfbee",
+  "#f8f5df",
+  "#ece7c4"
+ ]
+}

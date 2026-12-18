@@ -1,0 +1,51 @@
+{
+ "description": "Provence: lavender, sage, dusty rose and wheat",
+ "font": "adventor",
+ "leaf": "willow",
+ "frame": "single",
+ "ink": "#3a3145",
+ "muted": "#6c637a",
+ "muted_small_print": "#4d4459",
+ "duplicate_text": "#7a7187",
+ "bark": [
+  "#a8998f",
+  "#807268"
+ ],
+ "shoot": "#998a80",
+ "families": [
+  [
+   "#a995cf",
+   "#7960a8",
+   "#50397c"
+  ],
+  [
+   "#9db58a",
+   "#6c8858",
+   "#475f37"
+  ],
+  [
+   "#d9a0b0",
+   "#b0667c",
+   "#7c3f54"
+  ],
+  [
+   "#d9c07c",
+   "#ab8f44",
+   "#766022"
+  ]
+ ],
+ "highlight": "#5b3f8f",
+ "glint": "#f1ebfa",
+ "box": "#fdfbff",
+ "box_duplicate": "#f2eef7",
+ "grass": [
+  "#93aa7c",
+  "#4f6a3c"
+ ],
+ "stem": "#6c8858",
+ "paper": [
+  "#fcfaff",
+  "#f5f1f9",
+  "#e7dff0"
+ ]
+}

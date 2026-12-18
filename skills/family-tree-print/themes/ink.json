@@ -1,0 +1,51 @@
+{
+ "description": "Black and white: pen drawing on white paper",
+ "frame": "single",
+ "shadow_opacity": ".18",
+ "ink": "#1c1c1c",
+ "muted": "#555555",
+ "muted_small_print": "#3a3a3a",
+ "duplicate_text": "#666666",
+ "bark": [
+  "#c9c9c9",
+  "#8f8f8f"
+ ],
+ "shoot": "#b5b5b5",
+ "shadow": "#000000",
+ "families": [
+  [
+   "#b8b8b8",
+   "#6e6e6e",
+   "#2a2a2a"
+  ],
+  [
+   "#dcdcdc",
+   "#8c8c8c",
+   "#3a3a3a"
+  ],
+  [
+   "#9a9a9a",
+   "#5a5a5a",
+   "#1c1c1c"
+  ],
+  [
+   "#cacaca",
+   "#7c7c7c",
+   "#333333"
+  ]
+ ],
+ "highlight": "#000000",
+ "glint": "#ffffff",
+ "box": "#ffffff",
+ "box_duplicate": "#f0f0f0",
+ "grass": [
+  "#9a9a9a",
+  "#3a3a3a"
+ ],
+ "stem": "#5a5a5a",
+ "paper": [
+  "#ffffff",
+  "#ffffff",
+  "#f6f6f6"
+ ]
+}

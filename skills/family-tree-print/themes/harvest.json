@@ -1,0 +1,38 @@
+{
+ "description": "Harvest time: wheat, pumpkin, barn red and olive",
+ "font": "bonum",
+ "families": [
+  [
+   "#e2c25a",
+   "#b9952a",
+   "#7a6010"
+  ],
+  [
+   "#e08a3a",
+   "#b5621a",
+   "#7c3f0a"
+  ],
+  [
+   "#bf4f3f",
+   "#942f24",
+   "#661a12"
+  ],
+  [
+   "#8f9a4a",
+   "#667028",
+   "#434a14"
+  ]
+ ],
+ "highlight": "#8a2a1a",
+ "glint": "#f9e7a0",
+ "grass": [
+  "#b5a84e",
+  "#6a5f22"
+ ],
+ "stem": "#667028",
+ "paper": [
+  "#fdf7e3",
+  "#f9eecd",
+  "#efdcaa"
+ ]
+}

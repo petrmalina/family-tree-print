@@ -1,0 +1,38 @@
+{
+ "description": "Deep woodland greens with moss and fern",
+ "font": "schola",
+ "families": [
+  [
+   "#7fa046",
+   "#557326",
+   "#384f15"
+  ],
+  [
+   "#b5b84e",
+   "#86892a",
+   "#5a5c16"
+  ],
+  [
+   "#4f8f66",
+   "#2f6a45",
+   "#1b4a2d"
+  ],
+  [
+   "#7da38f",
+   "#4f7765",
+   "#325243"
+  ]
+ ],
+ "highlight": "#2f5a2a",
+ "glint": "#dfe8a8",
+ "grass": [
+  "#6f9040",
+  "#35501c"
+ ],
+ "stem": "#557326",
+ "paper": [
+  "#f8f8ea",
+  "#f0f1dc",
+  "#dfe3c2"
+ ]
+}

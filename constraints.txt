@@ -1,0 +1,4 @@
+# Versions the golden test in tests/test_pipeline.py was made with: pip install -r requirements.txt -c constraints.txt
+# The drawing depends on shapely (GEOS geometry) and Pillow (text widths); numpy is used only by the layout search and the export.
+shapely==2.2.0
+pillow==13.0.0

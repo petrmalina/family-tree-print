@@ -1,0 +1,38 @@
+{
+ "description": "Autumn foliage: rust, gold, wine and olive",
+ "font": "pagella",
+ "families": [
+  [
+   "#d98a3a",
+   "#b0611c",
+   "#7a3d0c"
+  ],
+  [
+   "#e3b53f",
+   "#b98a1c",
+   "#7d5a0c"
+  ],
+  [
+   "#b5493b",
+   "#8a2c22",
+   "#641a14"
+  ],
+  [
+   "#9a9a4a",
+   "#6e6e2a",
+   "#4a4a18"
+  ]
+ ],
+ "highlight": "#7a1f2b",
+ "glint": "#f3d27a",
+ "grass": [
+  "#a39a4e",
+  "#5e5522"
+ ],
+ "stem": "#6e6e2a",
+ "paper": [
+  "#fcf5e4",
+  "#f7ebd2",
+  "#ecd9b4"
+ ]
+}

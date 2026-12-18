@@ -1,0 +1,48 @@
+{
+ "description": "Burgundy, dusty pink, plum and mauve",
+ "font": "termes",
+ "bark": [
+  "#a3857a",
+  "#7a5f55"
+ ],
+ "shoot": "#94766b",
+ "ink": "#3a2226",
+ "muted": "#6e5257",
+ "muted_small_print": "#4f373b",
+ "families": [
+  [
+   "#b85a6a",
+   "#8c3040",
+   "#631c2a"
+  ],
+  [
+   "#dba3a8",
+   "#b56e76",
+   "#80434b"
+  ],
+  [
+   "#8f6a9a",
+   "#68457a",
+   "#452b54"
+  ],
+  [
+   "#c79a8a",
+   "#9c6c5b",
+   "#6d4437"
+  ]
+ ],
+ "highlight": "#7a1830",
+ "glint": "#f7dfe2",
+ "box": "#fdf7f5",
+ "box_duplicate": "#f4e8e5",
+ "grass": [
+  "#a39a6a",
+  "#5f5a30"
+ ],
+ "stem": "#8c3040",
+ "paper": [
+  "#fdf6f3",
+  "#f8ebe7",
+  "#eed9d3"
+ ]
+}

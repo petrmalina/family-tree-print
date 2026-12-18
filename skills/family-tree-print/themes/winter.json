@@ -1,0 +1,52 @@
+{
+ "description": "Cool tones: blue, teal, slate and frosty green, sans-serif type",
+ "font": "heros",
+ "leaf": "willow",
+ "frame": "single",
+ "ink": "#22303c",
+ "muted": "#556472",
+ "muted_small_print": "#3a4855",
+ "duplicate_text": "#66747f",
+ "bark": [
+  "#9c9a94",
+  "#75736d"
+ ],
+ "shoot": "#8d8b85",
+ "shadow": "#22303c",
+ "families": [
+  [
+   "#6f9fc4",
+   "#3f6f96",
+   "#27496a"
+  ],
+  [
+   "#5fa8a8",
+   "#317878",
+   "#1d5252"
+  ],
+  [
+   "#9aa7c9",
+   "#62709b",
+   "#3f4a70"
+  ],
+  [
+   "#8fb39a",
+   "#5a8468",
+   "#375a43"
+  ]
+ ],
+ "highlight": "#1f4e79",
+ "glint": "#e6f0f5",
+ "box": "#fafcfd",
+ "box_duplicate": "#edf2f5",
+ "grass": [
+  "#8aa38f",
+  "#4a6652"
+ ],
+ "stem": "#5a8468",
+ "paper": [
+  "#fbfcfc",
+  "#f1f5f6",
+  "#dfe8ec"
+ ]
+}

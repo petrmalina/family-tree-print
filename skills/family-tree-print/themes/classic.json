@@ -1,0 +1,53 @@
+{
+ "description": "Green, ochre, emerald and copper leaves on warm paper",
+ "font": "libertine",
+ "leaf": "beech",
+ "frame": "double",
+ "box_style": "double",
+ "ink": "#3a2a1c",
+ "muted": "#6b5842",
+ "muted_small_print": "#4a3827",
+ "duplicate_text": "#7a6853",
+ "bark": [
+  "#b3936b",
+  "#8d6d49"
+ ],
+ "shoot": "#a5825a",
+ "shadow": "#3a2a1c",
+ "families": [
+  [
+   "#8aa04d",
+   "#5c7230",
+   "#3f5220"
+  ],
+  [
+   "#cfa548",
+   "#a67c2a",
+   "#7a5716"
+  ],
+  [
+   "#5f8f74",
+   "#3c6a52",
+   "#264b39"
+  ],
+  [
+   "#c47a4c",
+   "#984f2b",
+   "#6d3519"
+  ]
+ ],
+ "highlight": "#a2213f",
+ "glint": "#e9d48a",
+ "box": "#fbf5e6",
+ "box_duplicate": "#f3ead2",
+ "grass": [
+  "#7d9248",
+  "#3f5220"
+ ],
+ "stem": "#5c7230",
+ "paper": [
+  "#fbf6e8",
+  "#f6eed9",
+  "#ecdfc1"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "description": "Vineyard: grape purple, vine green, wine red and gold",
+ "font": "pagella",
+ "leaf": "linden",
+ "families": [
+  [
+   "#8a6aa8",
+   "#5f3f80",
+   "#3f2658"
+  ],
+  [
+   "#9bb04f",
+   "#6c8226",
+   "#465612"
+  ],
+  [
+   "#b5485a",
+   "#8a2536",
+   "#5e1422"
+  ],
+  [
+   "#d9b455",
+   "#ab8526",
+   "#735710"
+  ]
+ ],
+ "highlight": "#5e1438",
+ "glint": "#efe2b0",
+ "grass": [
+  "#8aa04d",
+  "#46561a"
+ ],
+ "stem": "#6c8226",
+ "paper": [
+  "#fcf7ea",
+  "#f6eedb",
+  "#eadcbf"
+ ]
+}

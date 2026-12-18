@@ -1,0 +1,52 @@
+{
+ "description": "Scandinavian calm: slate, sand, terracotta and sage on off-white, plain boxes",
+ "font": "heros",
+ "frame": "none",
+ "box_style": "plain",
+ "shadow_opacity": ".15",
+ "ink": "#2d2f33",
+ "muted": "#666a70",
+ "muted_small_print": "#45494f",
+ "duplicate_text": "#74787e",
+ "bark": [
+  "#b9aa98",
+  "#8f8272"
+ ],
+ "shoot": "#a89a88",
+ "families": [
+  [
+   "#7d92a6",
+   "#54697d",
+   "#36485a"
+  ],
+  [
+   "#cdb58f",
+   "#a3895f",
+   "#6f5a38"
+  ],
+  [
+   "#cf8a6c",
+   "#a65f42",
+   "#733c26"
+  ],
+  [
+   "#a3b59a",
+   "#74896a",
+   "#4c6044"
+  ]
+ ],
+ "highlight": "#2d2f33",
+ "glint": "#eef0ee",
+ "box": "#ffffff",
+ "box_duplicate": "#f1f1ee",
+ "grass": [
+  "#a3b59a",
+  "#5d7254"
+ ],
+ "stem": "#74896a",
+ "paper": [
+  "#fafaf7",
+  "#f6f5f1",
+  "#efede7"
+ ]
+}

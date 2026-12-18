@@ -1,0 +1,40 @@
+{
+ "description": "Heraldic: navy, burgundy, forest green and gold on parchment",
+ "font": "termes",
+ "families": [
+  [
+   "#4f6a9a",
+   "#2a4474",
+   "#172a50"
+  ],
+  [
+   "#b04a55",
+   "#851f30",
+   "#5a0f1e"
+  ],
+  [
+   "#4f8a5a",
+   "#2a6238",
+   "#164224"
+  ],
+  [
+   "#d6b45a",
+   "#a8842a",
+   "#6f5510"
+  ]
+ ],
+ "highlight": "#851f30",
+ "glint": "#f0e0a8",
+ "box": "#fbf4e0",
+ "box_duplicate": "#f0e6cb",
+ "grass": [
+  "#7d9248",
+  "#3f5220"
+ ],
+ "stem": "#2a6238",
+ "paper": [
+  "#f8efd8",
+  "#f1e4c3",
+  "#e0cc9c"
+ ]
+}

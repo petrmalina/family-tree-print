@@ -1,0 +1,50 @@
+{
+ "description": "Glowing embers: orange, gold and red on charcoal",
+ "font": "bonum",
+ "on_paper": "#f0e3cf",
+ "muted_on_paper": "#c2b5a2",
+ "legend_tone": 0,
+ "shadow": "#000000",
+ "shadow_opacity": ".5",
+ "bark": [
+  "#8f7a68",
+  "#66554a"
+ ],
+ "shoot": "#806b5a",
+ "families": [
+  [
+   "#f09a3a",
+   "#c26a14",
+   "#7a3f06"
+  ],
+  [
+   "#f0cf5a",
+   "#c29f22",
+   "#7a620c"
+  ],
+  [
+   "#e0584a",
+   "#b22c22",
+   "#701610"
+  ],
+  [
+   "#e8b08a",
+   "#b97a52",
+   "#77482c"
+  ]
+ ],
+ "highlight": "#9a2a12",
+ "glint": "#fff0b0",
+ "box": "#fbf5e8",
+ "box_duplicate": "#ebe2cf",
+ "grass": [
+  "#8a7a4a",
+  "#4a3f22"
+ ],
+ "stem": "#c26a14",
+ "paper": [
+  "#3a3432",
+  "#2b2625",
+  "#1a1716"
+ ]
+}
