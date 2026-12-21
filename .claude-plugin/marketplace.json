@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "family-tree-print",
-  "description": "Claude Code skill: illustrated family tree poster for print.",
+  "description": "Skill for coding agents: illustrated family tree poster for print.",
   "owner": {
     "name": "Petr Malina"
   },

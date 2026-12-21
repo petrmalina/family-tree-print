@@ -17,7 +17,9 @@ A larger tree, 260 ancestors on 100 × 70 cm, drawn from the made-up sample fami
 
 ![260 ancestors](docs/large.jpg)
 
-## Use it with Claude Code
+## Use it with a coding agent
+
+### With Claude Code
 
 ```
 /plugin marketplace add petrmalina/family-tree-print
@@ -25,6 +27,19 @@ A larger tree, 260 ancestors on 100 × 70 cm, drawn from the made-up sample fami
 ```
 
 Restart Claude Code and say what you want, for example *"make a family tree poster from my GEDCOM file for my mother, 70 × 50 cm"*. Claude asks who the tree is for, shows the themes, builds the tree, checks it and gives you the files for the print shop.
+
+### With Codex and other agents
+
+The skill is a plain `SKILL.md` with Python scripts, so it is not tied to one agent. [Codex](https://github.com/openai/codex) reads the same plugin files:
+
+```
+codex plugin marketplace add petrmalina/family-tree-print
+codex plugin add family-tree-print@family-tree-print
+```
+
+Then ask for a poster the same way. It needs a Codex CLI recent enough to have `codex plugin`. Chrome cannot start inside the default Codex sandbox, so approve it when Codex asks to run the drawing step outside the sandbox (or start Codex with a sandbox setting that allows it). The scripts need Chrome and Ghostscript on your computer, so this works with agents that run commands locally, not in the ChatGPT app.
+
+Any other agent can follow [AGENTS.md](AGENTS.md) in a clone of this repository.
 
 ### Together with rodokmen-skill
 
@@ -145,6 +160,7 @@ Set with `--lang` or `"lang"`. Translated are the labels printed by the tool (le
 
 - **Chrome not found**: `--check-setup` looks for `google-chrome`, `chromium`, `chromium-browser` and `microsoft-edge` on the PATH and for the usual app locations on macOS. Point `FTP_BROWSER` at any other Chrome-based browser.
 - **Printing to PDF fails with Chromium from snap** (the default on Ubuntu): snap apps cannot read hidden folders or `/tmp`. Keep the definition file in an ordinary folder in your home directory, or install Google Chrome.
+- **A browser was found but did not load a page**: usually the command runs in a sandbox that blocks Chrome (coding agents often use one); run it outside the sandbox. Otherwise check that `FTP_BROWSER`, if set, points at a Chrome-based browser.
 - **The first run takes long**: the layout search runs once per set of ancestors and is cached in `<name>_layout.json`. Delete that file to search again.
 - **A check reports a problem**: `check.py` and `measure.py` print what is wrong (missing or extra boxes, text that does not fit). Shorten the caption or the note, or choose a larger `--size`.
 

@@ -19,6 +19,8 @@ Talk to the user in their language and without technical terms. Most users are n
 
 Fonts are bundled, nothing to install. Linux and macOS; on Windows use WSL. `python SKILL_DIR/scripts/make.py --check-setup` says what is missing. Let the user approve any installation.
 
+**If your commands run in a restricted sandbox** (for example the default workspace sandbox of Codex): Chrome cannot start inside it, and `--check-setup` then reports a browser that was found but did not load a page. Ask the user to approve running the scripts that start the browser (`make.py`, `tree.py`, `measure.py`, `booklet.py`) outside the sandbox. Do not replace the browser step with another renderer or your own drawing: the print PDF and the text check come only from these scripts.
+
 ## Workflow
 
 1. **Ask before drawing.** Three questions, at once:

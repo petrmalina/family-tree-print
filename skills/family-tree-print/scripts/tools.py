@@ -1,5 +1,5 @@
 """External programs (Chrome or Chromium, Ghostscript, poppler) and safe file writing, shared by the scripts."""
-import base64, os, pathlib, shutil, subprocess, sys, tempfile
+import base64, os, pathlib, re, shutil, subprocess, sys, tempfile
 
 BROWSERS = ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome", "microsoft-edge",
             "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Chromium.app/Contents/MacOS/Chromium",
@@ -19,6 +19,24 @@ def find_browser():
 def browser():
     return find_browser() or sys.exit("Google Chrome or Chromium not found (needed to print the page to PDF). "
                                       "Install one, or set FTP_BROWSER to its path.")
+
+
+SANDBOX_HINT = ("If this runs inside a restricted command sandbox (for example the one of a coding agent), the browser "
+                "cannot start there: run the command again outside the sandbox, with the user's approval.")
+
+
+def browser_problem():
+    """None when the browser can load a page here, otherwise the reason (found but blocked, for example by a sandbox)"""
+    try:
+        r = subprocess.run(headless("--dump-dom", "about:blank"), capture_output=True, text=True, errors="replace", timeout=TIMEOUT)
+    except subprocess.TimeoutExpired:
+        return f"no answer in {TIMEOUT} s"
+    except OSError as e:
+        return e.strerror or str(e)
+    if r.returncode == 0 and "<html" in r.stdout: return None
+    if r.returncode == 0: return "it printed no page"
+    last = ((r.stderr or "").strip().splitlines() or [""])[-1]
+    return re.sub(r"^\[[^\]]*\]\s*", "", last) or f"exit code {r.returncode}"       # without Chrome's log prefix
 
 
 def run(cmd, what, **kw):
@@ -49,7 +67,7 @@ def print_pdf(html_file, pdf_file, what="Printing to PDF"):
                      pathlib.Path(html_file).resolve().as_uri()), what)
         if not os.path.exists(tmp) or os.path.getsize(tmp) < 1000:
             sys.exit(f"{what} failed: the browser wrote no PDF. With Chromium from snap, keep the files in an ordinary "
-                     "folder in your home directory (not in /tmp or a hidden folder).")
+                     "folder in your home directory (not in /tmp or a hidden folder). " + SANDBOX_HINT)
         os.replace(tmp, pdf_file)
     finally:
         if os.path.exists(tmp): os.remove(tmp)
@@ -96,7 +114,11 @@ def font_faces(font_file):
 
 
 def _tmp_next_to(path, suffix):
-    fd, tmp = tempfile.mkstemp(prefix="_tmp_", suffix=suffix, dir=os.path.dirname(os.path.abspath(path)))
+    try:
+        fd, tmp = tempfile.mkstemp(prefix="_tmp_", suffix=suffix, dir=os.path.dirname(os.path.abspath(path)))
+    except OSError as e:
+        sys.exit(f"Cannot write into {os.path.dirname(os.path.abspath(path))}: {e.strerror}. If a command sandbox limits where "
+                 "files may be written, keep the definition file inside the allowed folder.")
     os.close(fd)
     mask = os.umask(0); os.umask(mask)
     os.chmod(tmp, 0o666 & ~mask)                     # the usual permissions of a new file, not the private ones of mkstemp

@@ -1,6 +1,6 @@
 {
   "name": "family-tree-print",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Illustrated family tree poster for large-format print, plus an A4 booklet. From GEDCOM, from a rodokmen-skill project, or from a simple JSON file. 20 themes, 15 languages.",
   "author": {
     "name": "Petr Malina"

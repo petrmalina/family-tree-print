@@ -88,3 +88,8 @@ def test_labels_are_escaped(example):
     assert "Mum &amp; &lt;Dad&gt;" in page and "<Dad>" not in page
     r = run("check.py", env={"TREE": str(example)})
     assert r.returncode == 0, r.stdout
+
+
+def test_setup_check_names_a_browser_that_cannot_start():
+    r = run("make.py", "--check-setup", env={"FTP_BROWSER": "false"})      # `false` exists and always fails, like a browser blocked by a sandbox
+    assert r.returncode != 0 and "did not load a page" in r.stderr and "sandbox" in r.stderr, r.stderr

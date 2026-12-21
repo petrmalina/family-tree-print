@@ -13,7 +13,10 @@ def missing_setup():
     for m, b in (("shapely", "shapely"), ("numpy", "numpy"), ("PIL", "pillow")):
         try: __import__(m)
         except ImportError: out.append(f"Python package {b} (pip install -r requirements.txt, into the environment that runs this script)")
-    if not tools.find_browser(): out.append("Google Chrome or Chromium (or set FTP_BROWSER to its path)")
+    found = tools.find_browser()
+    why = tools.browser_problem() if found else None
+    if not found: out.append("Google Chrome or Chromium (or set FTP_BROWSER to its path)")
+    elif why: out.append(f"a browser that can start: {os.path.basename(found)} was found but did not load a page ({why}). " + tools.SANDBOX_HINT)
     if not shutil.which("gs"): out.append("Ghostscript (gs)")
     for p in ("pdftoppm", "pdfinfo"):
         if not shutil.which(p): out.append(f"poppler ({p})")
